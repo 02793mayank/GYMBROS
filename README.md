@@ -16,7 +16,7 @@ Then open **[http://localhost:5173](http://localhost:5173)** in your browser.
 
 - [`api/`](api/) — Backend API server (passkeys, session management, workout data storage).
 - [`frontend/`](frontend/) — React + Vite web application with responsive UI, charts, and rest timers.
-- [`catalogue/media/`](catalogue/media/) — 1,300+ animated exercise demonstrations and still pictures.
+- [`catalogue/media/`](catalogue/media/) — 300+ animated exercise demonstrations and still pictures.
 - [`data/`](data/) — Your local database (`db.json`), users, and saved workouts. *(Backup this folder to preserve data)*.
 - [`.env`](.env) — Local configuration (`PORT=3000`, `ORIGIN=http://localhost:5173`).
 - [`start-gymBro.bat`](start-gymBro.bat) — 1-click Windows launcher.
